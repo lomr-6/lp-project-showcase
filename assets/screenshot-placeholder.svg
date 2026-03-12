@@ -1,0 +1,63 @@
+<svg width="900" height="500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0ead2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dde5b6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="900" height="500" fill="url(#bg2)" rx="12"/>
+  
+  <!-- Browser chrome mockup -->
+  <rect x="50" y="40" width="800" height="420" rx="8" fill="#ffffff" stroke="#dde5b6" stroke-width="1.5"/>
+  
+  <!-- Title bar -->
+  <rect x="50" y="40" width="800" height="36" rx="8" fill="#f8f8f8"/>
+  <rect x="50" y="68" width="800" height="8" fill="#f8f8f8"/>
+  <circle cx="74" cy="58" r="6" fill="#ff5f57"/>
+  <circle cx="94" cy="58" r="6" fill="#febc2e"/>
+  <circle cx="114" cy="58" r="6" fill="#28c840"/>
+  
+  <!-- Navbar mockup -->
+  <rect x="50" y="76" width="800" height="40" fill="#ffffff"/>
+  <rect x="80" y="88" width="100" height="14" rx="3" fill="#6c584c" opacity="0.7"/>
+  <rect x="620" y="86" width="60" height="18" rx="4" fill="#f0ead2"/>
+  <rect x="690" y="86" width="70" height="18" rx="4" fill="#adc178"/>
+  
+  <!-- Content area -->
+  <rect x="80" y="140" width="340" height="20" rx="3" fill="#6c584c" opacity="0.6"/>
+  <rect x="80" y="170" width="280" height="14" rx="3" fill="#a98467" opacity="0.4"/>
+  <rect x="80" y="190" width="300" height="14" rx="3" fill="#a98467" opacity="0.3"/>
+  
+  <!-- Search bar mockup -->
+  <rect x="80" y="230" width="350" height="40" rx="8" fill="#f0ead2" stroke="#dde5b6" stroke-width="1"/>
+  <rect x="340" y="236" width="80" height="28" rx="6" fill="#adc178"/>
+  
+  <!-- Cards mockup -->
+  <rect x="80" y="300" width="160" height="140" rx="8" fill="#ffffff" stroke="#dde5b6" stroke-width="1"/>
+  <rect x="80" y="300" width="160" height="70" rx="8" fill="#dde5b6"/>
+  <rect x="80" y="362" width="160" height="8" fill="#dde5b6" rx="0"/>
+  <rect x="92" y="382" width="100" height="10" rx="2" fill="#6c584c" opacity="0.5"/>
+  <rect x="92" y="400" width="70" height="8" rx="2" fill="#a98467" opacity="0.3"/>
+  <rect x="92" y="418" width="50" height="8" rx="2" fill="#adc178" opacity="0.5"/>
+  
+  <rect x="260" y="300" width="160" height="140" rx="8" fill="#ffffff" stroke="#dde5b6" stroke-width="1"/>
+  <rect x="260" y="300" width="160" height="70" rx="8" fill="#dde5b6"/>
+  <rect x="260" y="362" width="160" height="8" fill="#dde5b6" rx="0"/>
+  <rect x="272" y="382" width="100" height="10" rx="2" fill="#6c584c" opacity="0.5"/>
+  <rect x="272" y="400" width="70" height="8" rx="2" fill="#a98467" opacity="0.3"/>
+  <rect x="272" y="418" width="50" height="8" rx="2" fill="#adc178" opacity="0.5"/>
+  
+  <!-- Right side: map placeholder -->
+  <rect x="470" y="130" width="350" height="310" rx="8" fill="#dde5b6" opacity="0.5"/>
+  <circle cx="560" cy="250" r="8" fill="#adc178" stroke="#6c584c" stroke-width="2"/>
+  <circle cx="640" cy="310" r="8" fill="#adc178" stroke="#6c584c" stroke-width="2"/>
+  <circle cx="710" cy="220" r="8" fill="#adc178" stroke="#6c584c" stroke-width="2"/>
+  <circle cx="590" cy="350" r="8" fill="#adc178" stroke="#6c584c" stroke-width="2"/>
+  
+  <!-- "Coming soon" overlay -->
+  <rect x="300" y="210" width="300" height="80" rx="12" fill="#6c584c" opacity="0.9"/>
+  <text x="450" y="248" font-family="Inter, -apple-system, sans-serif" font-weight="600" font-size="18" fill="#f0ead2" text-anchor="middle">Screenshots à venir</text>
+  <text x="450" y="272" font-family="Inter, -apple-system, sans-serif" font-weight="400" font-size="13" fill="#a98467" text-anchor="middle">MVP en cours de développement</text>
+</svg>

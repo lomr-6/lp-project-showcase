@@ -1,0 +1,42 @@
+<svg width="1200" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0ead2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dde5b6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="400" fill="url(#bg)" rx="12"/>
+  
+  <!-- Decorative circles -->
+  <circle cx="950" cy="80" r="120" fill="#adc178" opacity="0.15"/>
+  <circle cx="1050" cy="200" r="80" fill="#a98467" opacity="0.1"/>
+  <circle cx="180" cy="320" r="100" fill="#adc178" opacity="0.1"/>
+  <circle cx="80" cy="180" r="60" fill="#6c584c" opacity="0.08"/>
+  
+  <!-- Decorative lines -->
+  <line x1="850" y1="50" x2="900" y2="150" stroke="#adc178" stroke-width="2" opacity="0.3"/>
+  <line x1="870" y1="50" x2="920" y2="150" stroke="#a98467" stroke-width="1.5" opacity="0.2"/>
+  <line x1="300" y1="350" x2="400" y2="300" stroke="#6c584c" stroke-width="1.5" opacity="0.15"/>
+  
+  <!-- Small geometric shapes -->
+  <rect x="1000" y="300" width="40" height="40" rx="8" fill="#adc178" opacity="0.2" transform="rotate(15 1020 320)"/>
+  <rect x="150" y="60" width="30" height="30" rx="6" fill="#a98467" opacity="0.15" transform="rotate(-10 165 75)"/>
+  
+  <!-- Logo text -->
+  <text x="600" y="170" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-weight="700" font-size="56" fill="#6c584c" text-anchor="middle" letter-spacing="-1">L//P//PROJECT</text>
+  
+  <!-- Tagline -->
+  <text x="600" y="220" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-weight="400" font-size="22" fill="#a98467" text-anchor="middle">La plateforme qui connecte artisans et particuliers</text>
+  
+  <!-- Badge-like elements -->
+  <rect x="410" y="255" width="120" height="32" rx="16" fill="#adc178" opacity="0.9"/>
+  <text x="470" y="276" font-family="Inter, sans-serif" font-weight="500" font-size="13" fill="white" text-anchor="middle">Marketplace</text>
+  
+  <rect x="545" y="255" width="110" height="32" rx="16" fill="#6c584c" opacity="0.9"/>
+  <text x="600" y="276" font-family="Inter, sans-serif" font-weight="500" font-size="13" fill="#f0ead2" text-anchor="middle">Artisans</text>
+  
+  <rect x="670" y="255" width="130" height="32" rx="16" fill="#a98467" opacity="0.9"/>
+  <text x="735" y="276" font-family="Inter, sans-serif" font-weight="500" font-size="13" fill="white" text-anchor="middle">Mise en relation</text>
+</svg>
